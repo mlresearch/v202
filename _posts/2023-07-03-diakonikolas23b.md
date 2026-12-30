@@ -3,10 +3,10 @@ title: Near-Optimal Cryptographic Hardness of Agnostically Learning Halfspaces a
   ReLU Regression under Gaussian Marginals
 openreview: ZDCcGnQhCt
 abstract: We study the task of agnostically learning halfspaces under the Gaussian
-  distribution. Specifically, given labeled examples $(\\mathbf{x},y)$ from an unknown
-  distribution on $\\mathbb{R}^n \\times \\{\pm 1 \\}$, whose marginal distribution
-  on $\\mathbf{x}$ is the standard Gaussian and the labels $y$ can be arbitrary, the
-  goal is to output a hypothesis with 0-1 loss $\\mathrm{OPT}+\\epsilon$, where $\\mathrm{OPT}$
+  distribution. Specifically, given labeled examples $(\mathbf{x},y)$ from an unknown
+  distribution on $\mathbb{R}^n \times \{\pm 1 \}$, whose marginal distribution
+  on $\mathbf{x}$ is the standard Gaussian and the labels $y$ can be arbitrary, the
+  goal is to output a hypothesis with 0-1 loss $\mathrm{OPT}+\epsilon$, where $\mathrm{OPT}$
   is the 0-1 loss of the best-fitting halfspace. We prove a near-optimal computational
   hardness result for this task, under the widely believed sub-exponential time hardness
   of the Learning with Errors (LWE) problem. Prior hardness results are either qualitatively

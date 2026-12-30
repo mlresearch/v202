@@ -31,7 +31,7 @@ bibtex_author: Rodr\'{\i}guez G\'{a}lvez, Borja and Blaas, Arno and Rodriguez, P
   Zappella, Luca
 author:
 - given: Borja
-  family: Rodrı́guez Gálvez
+  family: Rodríguez Gálvez
 - given: Arno
   family: Blaas
 - given: Pau
